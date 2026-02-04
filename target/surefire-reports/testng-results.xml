@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-04T16:39:44 IST" name="API Suite" finished-at="2026-02-04T16:39:49 IST" duration-ms="5370">
+    <groups>
+    </groups>
+    <test started-at="2026-02-04T16:39:44 IST" name="Notes API Tests" finished-at="2026-02-04T16:39:49 IST" duration-ms="5370">
+      <class name="com.example.api.tests.NotesApiTest">
+        <test-method signature="getAllNotes()[pri:1, instance:com.example.api.tests.NotesApiTest@e70f13a]" started-at="2026-02-04T16:39:44 IST" name="getAllNotes" finished-at="2026-02-04T16:39:47 IST" duration-ms="3100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllNotes -->
+        <test-method signature="addNote()[pri:2, instance:com.example.api.tests.NotesApiTest@e70f13a]" started-at="2026-02-04T16:39:47 IST" name="addNote" finished-at="2026-02-04T16:39:49 IST" duration-ms="1740" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addNote -->
+        <test-method signature="updateNote()[pri:3, instance:com.example.api.tests.NotesApiTest@e70f13a]" started-at="2026-02-04T16:39:49 IST" name="updateNote" finished-at="2026-02-04T16:39:49 IST" duration-ms="258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateNote -->
+        <test-method signature="deleteNote()[pri:4, instance:com.example.api.tests.NotesApiTest@e70f13a]" started-at="2026-02-04T16:39:49 IST" name="deleteNote" finished-at="2026-02-04T16:39:49 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteNote -->
+      </class> <!-- com.example.api.tests.NotesApiTest -->
+    </test> <!-- Notes API Tests -->
+  </suite> <!-- API Suite -->
+</testng-results>
